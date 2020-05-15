@@ -6,15 +6,41 @@ Using the data in the electronic [World Treaty Index (eWTI)](http://worldtreatyi
 This selection is basically just eWTI’s topic: 7CULT. But with some corrections and additions. The principle is to include all bilateral agreements that the WTI, and UNESCO, called "cultural": that means both (a) general cultural agreements and (b) narrow agreements on specific exchanges or programs labeled as cultural. So I create a new set called 7CULT+, by marking with the relevant agreements with "yes" in excel file column B "is_cultural?". 
 
 7CULT+ includes: Everything that WTI places under 7CULT
+
 __PLUS__ 
-+ A few 7EDUC agreements (especially from before 1950) that actually were general “intellectual” agreements.
++ A few 7EDUC agreements (especially from before 1950) that were general agreements on “intellectual cooperation"
 + All agreements related to film (which I had removed “yes“ from earlier)
 
 __MINUS__
 - Agreements limited to specific dates (which were usually programs for exchanges, rather than general agreements), except where these were the first or only cultural agreement between the two states in question.
 
 The reason to remove these time-specific agreements is that they are included in the WTI in a highly inconsistent manner, creating misleading results. For example, I removed the “yes” from 419561, “DDR-USSR Cultural Cooperation 1960.” This is just a _Notiz_ noting the “Protokoll zwischen der DDR und die USSR über die kulturelle Zusammenarbeit im Jahre 1960.” This was surely just the annual plan of activities based on the existing and still valid cultural accord of 1956 (which was filed with UNTS). Including this in our “yes” group would make sense, but it is inconsistent; I see from printed East German records that there was a similar agreement “für das Jahr 1959” signed on 26.2.1959, and that’s not in WTI at all. Similarly, a few countries, notably China (PRC), North Korea, and Yugoslavia, filed all of its single-year program amendments in their own national treaty publications, and these have been entered into WTI. Other countries had such year to year agreements, too, but they are not filed here. So counting the ones from these three states would distort the data set. Keeping the first or only ones of this kind between two states make sense, however: the logic of that choice is that this treaty establishes that there was contact, which is important for our network visualizations. 
+
+To fix in: 7CULT+:
+- Remove yes from Brazil-Zaire, 9 November 1972 (see below)
+- Remove and rename USA-Romania 1963, 1964, 1967, 1968
+- Remove Sierra-USSR 1968
+
 		
 ### Create a new WTI (14 May version), including only General Cultural Agreements (7CULTGEN or 7GCA)
-This will offer a count of only General Cultural Agreements, removing anything that looks narrow. I do this practically by saving a copy of WTI, and then removing YES from the CTs with dates in the title, any specific agreements (on film, books, exhibitions, and so on) and other narrow descriptors. 
-	CHECK: re USA-USSR: remove several ”protocols” when creating 7CULTGEN.
+This will offer a count of only General Cultural Agreements, removing anything that looks narrow. I do this practically by saving a copy of WTI and selecting 7CULT: 
+
+__PLUS__
++ A few 7EDUC agreements (especially from before 1950) that were general agreements on “intellectual cooperation"
++ A few agreements with culture/cultural in their titles but categorized under other topic headings. 
+For example: (a) the USA-USSR Agreement on "Cultural, Technical and Educational Exchanges" (27 January 1958, 104350) is tagged as 3TECH, but should be included here (so I've added a "yes" in column B); (b) on the other hand, an agreement like Brazil-Zaire, 9 November 1972, 118811, on "economic, commercial, technical, scientific and cultural cooperation", is tagged as 1AMITY and is indeed a generic friendship treaty, and not a cultural agreement beyond its invocation of the "cultural" as one of several areas of development and fields of cooperation. So it is right not to include that here. (Remove from 7CULT+, too.)
+
+
+__MINUS__
+- CTs with dates in the title, except where these are the first/only ones between two states (see above)
+Note: Some treaties of this kind are not marked as such by their WTI titles. For example, USA and Romania signed a general cultural agreement (9 December 1960) and then four more (2 April 1963, 23 December 1964, 18 February 1967, 26 November 1968). But my examination of these treaty texts shows that these four were "exchanges of notes" outlining exchange arrangements for the coming two-year period. I removed the "yes" in this set and edited their titles to include years. (Should I make this change in the 7CULT+ set? It is interesting that the US chose to register these agreements in UNTS. Given how few cultural agreements the USA signed they make up a substantial percentage of the total! Well, for the sake of consistency I need to remove these from 7CULT+ as well.) 
+On the other hand: some protocols for one or two-year exchanges seem to be something different than proper general cultural agreements. For example: USSR signed a cultural agreement with Senegal in 1962 and filed this with UNTS (as Soviets did with most of their GCAs). In 1967 and 1968 USSR signed protocols with Sierra Leone (called "1967 cultural exchanges," "1968/69 Cultural Collaboration") and did not file these with UNTS. These, then, I choose here to classify as not belonging to the group of GCAs. (But the first of them can stay in the 7CULT+ section.) 
+
+According to the CIA's 1968 report ["World Strength of the Communist Party Organizations"](https://books.google.se/books?id=ExYvT8USx2sC&pg=RA2-PA146&lpg=RA2-PA146&dq=USSR+sierra+leone+1967+cultural+exchanges&source=bl&ots=xtVBRZJsim&sig=ACfU3U2Mlyge6-LeAQDLdPtPrPWVPm_EYg&hl=en&sa=X&ved=2ahUKEwiz6OOlzbXpAhVizqYKHTR_Dq4Q6AEwAXoECAkQAQ#v=onepage&q=USSR%20sierra%20leone%201967%20cultural%20exchanges&f=false), the USSR and Sierra Leone had signed an agreement on scientific, technical and cultural cooperation in 1965; the 1967 document was apparently a protocol to that agreement. But no 1965 agreement of this kind shows up in either UNTS or the sources on Soviet treaties. Oh well. 
+ 
+- any agreements whose titles suggest a narrow or specific focus (on art, archaeology, film/motion pictures, books, exhibitions, language/orthography, and so on).
+For example, USA-Guatemala agreement on "cultural property" (13 August 1970, 111047) is in fact a narrow "exchange of notes" related to moving art objects from Guatemala to New York for an exhibition at the Metropolitan Museum of Art. Not, that is, a general cultural agreement. See the text in [UNTS v. 775, p. 196.](https://treaties.un.org/doc/Publication/UNTS/Volume%20775/v775.pdf)
+- Agreements marked as 7CULT which are confined to academic exchanges only (and should probably have been tagged 7EDUC)
+For example, France-Sweden 3 June 1936, 418678, which outlines exchange of professors and the mutual recognition of academic degrees. Have removed "yes" from this one. It is possible that others of this kind are still in the sample. 
+
+
