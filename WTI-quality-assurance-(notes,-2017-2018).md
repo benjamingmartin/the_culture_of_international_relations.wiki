@@ -1,4 +1,3 @@
-## WTI Quality Assurance (things to check)
 
 A note about PERIODS:
 Ben creates (for historical reasons) the following time periods for analysis:
