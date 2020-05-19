@@ -19,14 +19,15 @@ The reason to remove these time-specific agreements is that they are included in
 May 15, 2020:
 
 To fix in: 7CULT+:
-- Remove yes from Brazil-Zaire, 9 November 1972 (see below)
-- Remove and rename USA-Romania 1963, 1964, 1967, 1968
-- Remove Sierra-USSR 1968
-- Remove Yugoslavia-Italy 1967
-- Remove France-Bulgaria 1936
-- re-check all 7EDUC agreements that I decided, at an earlier point, to assign "yes" to.
+- Remove yes from Brazil-Zaire, 9 November 1972 (see below) [done]
+- Remove and rename Romania-USA 1963, 1964, 1967, 1968; and USA-Romania 1970 [done] 
+- Remove Sierra-USSR 1968 [done]
+- Remove Yugoslavia-Italy 1967 [done]
+- Remove France-Bulgaria 1936 [done]
+- re-check all 7EDUC agreements that I decided, at an earlier point, to assign "yes" to [done, no new removals]
 
-
+May 19, 2020: 
+Made above edits; I will now consider 7CULT+ to be done and ready for use.
 		
 ### Create a new WTI (14 May version), including only General Cultural Agreements (7CULTGEN or 7GCA)
 This will offer a count of only General Cultural Agreements, removing anything that looks narrow. I do this practically by saving a copy of WTI and selecting 7CULT: 
@@ -49,7 +50,7 @@ For example, USA-Guatemala agreement on "cultural property" (13 August 1970, 111
 - Agreements marked as 7CULT which are confined to academic exchanges only (and should probably have been tagged 7EDUC)
 For example: 
 (a) France-Sweden 3 June 1936, 418678, which outlines exchange of professors and the mutual recognition of academic degrees. Have removed "yes" from this one. It is possible that others of this kind are still in the sample. 
-(b) Brazil's WWII-era agreements with Latin American states. Some of these are really educational agreements, which were called cultural when they were deposited with the UN after the war. Others were general cultural agreements!
+(b) Brazil's WWII-era agreements with Latin American states. Some of these are really educational agreements, which were called "cultural" when they were deposited with the UN after the war. Others were in fact general cultural agreements!
 
 Brazil-Paraguay: an educational agreement. Remove from this sample. 
 Brazil-Chile: GCA! Keep in the sample.
@@ -57,6 +58,7 @@ Brazil-Venezuela: GCA, if with somewhat dated language. Keep.
 Brazil-Dom Rep: an educational agreement (text just like Br-Parag). Remove from this sample.
 Brazil-Canada: an “exchange of notes constituting a cultural agreement”, but covering broad area. Keep. 
 Brazil-Ecuador: an old-fashioned educational agreement (text just like Br-Parag). Remove from this sample.
+[done]
 
 15 May:
 
@@ -68,5 +70,5 @@ Check:
 
 Yugoslavia's case makes me think: There is a difference (which is historically significant to me) between a state choosing to sign a proper GCA and not. So, I see that Yugoslavia signed several documents laying out specific cultural exchange programs with some countries, but also some proper GCAs with a different group of countries. (The first set are all with Y as party 1, the second set with Y as party 2.) If I leave these time-limited program documents in the 7CULTGEN (or 7GCA) sample, I miss that distinction. So: remove these from 7GCA but leave each first/only agreement between Yugo and country X in 7CULT+. (Done.) Countries with which Yugo had only a dated agreement (and therefore kept in 7CULT+): Congo, Tunisia, Pakistan, Iraq, Sudan, Kuwait, Morocco, Afghanistan.
 
-- Check all remaining 7EDUC agreements
-- Check all agreements tagged under title as "exchan".
+- Check all remaining 7EDUC agreements [done]
+- Check all agreements tagged under title as "exchan". [done; removed a few more agreements that were narrowly related to a particular library, shrine, or fund.]
