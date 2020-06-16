@@ -75,3 +75,6 @@ Yugoslavia's case makes me think: There is a difference (which is historically s
 
 - Check all remaining 7EDUC agreements [done]
 - Check all agreements tagged under title as "exchan". [done; removed a few more agreements that were narrowly related to a particular library, shrine, or fund.]
+
+16 June 2020:
+France-Haiti 19 April 1972 was a protocol, adding a mixed commission to oversee projects covered by the French-Haitian cultural agreement of 24 September 1945. So, this can stay in 7CULT+ but it was not a GCA. Removed "yes" from that column. 
