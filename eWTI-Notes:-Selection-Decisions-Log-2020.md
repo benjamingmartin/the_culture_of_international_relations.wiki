@@ -28,6 +28,9 @@ To fix in: 7CULT+:
 
 May 19, 2020: 
 Made above edits; I will now consider 7CULT+ to be done and ready for use.
+
+June 16, 2020:
+Czechoslovakia-France protocol of 26 September 1964 turns out to have been an implementation agreement, limited to activities during 1964-1966. So I edited the headnote in eWTI and am now removing "yes" from it in 7CULT+ and 7CULTGEN.
 		
 ### Create a new WTI (14 May version), including only General Cultural Agreements (7CULTGEN or 7GCA)
 This will offer a count of only General Cultural Agreements, removing anything that looks narrow. I do this practically by saving a copy of WTI and selecting 7CULT: 
