@@ -31,6 +31,9 @@ Made above edits; I will now consider 7CULT+ to be done and ready for use.
 
 June 16, 2020:
 Czechoslovakia-France protocol of 26 September 1964 turns out to have been an implementation agreement, limited to activities during 1964-1966. So I edited the headnote in eWTI and am now removing "yes" from it in 7CULT+ and 7CULTGEN.
+
+August 25, 2020:
+Dominican Republic-Spain agreement of 27 January 1953 is a duplicate; it appears also as Spain-Dom Rep (same date), UNTS source. Have removed "yes" (columns 7CULT+ and 7CULTGEN) from the Dom Rep-Spain version. 
 		
 ### Create a new WTI (14 May version), including only General Cultural Agreements (7CULTGEN or 7GCA)
 This will offer a count of only General Cultural Agreements, removing anything that looks narrow. I do this practically by saving a copy of WTI and selecting 7CULT: 
@@ -78,3 +81,6 @@ Yugoslavia's case makes me think: There is a difference (which is historically s
 
 16 June 2020:
 France-Haiti 19 April 1972 was a protocol, adding a mixed commission to oversee projects covered by the French-Haitian cultural agreement of 24 September 1945. So, this can stay in 7CULT+ but it was not a GCA. Removed "yes" from that column. 
+
+August 25, 2020:
+Dominican Republic-Spain agreement of 27 January 1953 is a duplicate; it appears also as Spain-Dom Rep (same date), UNTS source. Have removed "yes" (columns 7CULT+ and 7CULTGEN) from the Dom Rep-Spain version. 
