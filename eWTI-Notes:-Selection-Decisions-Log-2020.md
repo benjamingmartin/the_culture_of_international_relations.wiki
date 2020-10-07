@@ -84,3 +84,13 @@ France-Haiti 19 April 1972 was a protocol, adding a mixed commission to oversee 
 
 August 25, 2020:
 Dominican Republic-Spain agreement of 27 January 1953 is a duplicate; it appears also as Spain-Dom Rep (same date), UNTS source. Have removed "yes" (columns 7CULT+ and 7CULTGEN) from the Dom Rep-Spain version. 
+
+October 7, 2020:
+The cultural agreements signed by Egypt and Syria create some confusion, apparently because of the overlap from the period of the United Arab Republic (the union between Egypt and Syria that existed from 1958 to 1961). For example:
+- Cuba’s agreement with the United Arab Republic (the union between Egypt and Syria that existed from 1958 to 1961) was held to apply between Cuba and Syria as well as between Cuba and Egypt. For this reason it appears as two agreements in eWTI. See { | Office arabe de presse et de documentation, 1970 | | |zu:179448:UX5CQPY4} 
+- According to WTI, Spain signed a cultural agreement as party 2 with Syria and Egypt on 26-04-1951, which came into force apparently in 1959 (when both states were the UAR).
+
+The source of this confusion seems to be the publication _Repertoire des accords & engagements conclus par la R.A.S. de 1923 à 1969_ (Damascus, 1970), used as a source for preparing eWTI. This official record of Syria's treaties evidently includes treaties signed by United Arab Republic between 1958 and 1961, when Syria was a part of it. For that reason, some of the UAR's agreements appear twice in WTI, once for "Egypt," (since WTI does not have a separate name for Egypt during the period when the state was called UAR, 1958-1971), and once for Syria.
+To avoid double-counting, I could remove the "yes" (from both 7CULT+ and 7CULTGEN) for all entries for Syria where the treaties were actually signed by the UAR, between 1958 and 1961. WTI helps here: each treaty under Syria signed (or which came into force) in the UAR period is marked in the headnote "CULTURE (EGYPT)". Egypt's agreements from the same period are marked "CULTURE (UAR)"
+So, I am removing "yes" from all all entries for Syria marked in the headnote as "CULTURE (EGYPT)" wherever WTI has an agreement of the same date and with the same country but with Egypt (rather than Syria). I also replaced Syria with Egypt as Party 1 in the 19 October 1957 agreement with Czechoslovakia (which was signed with Egypt, not Syria!, see [here](https://www.mzv.cz/cairo/en/bilateral_relations/main_agreements_signed_between_the_czech/index.html)). 
+Done. But note that there are a few with Party 1 Syria which are marked "CULTURE (EGYPT)" but that do not have a corresponding agreement signed by Egypt. So a few will be left as signed by Syria. They should probably really say Egypt instead, but I cannot fix them all now. 
