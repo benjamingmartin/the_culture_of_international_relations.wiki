@@ -108,8 +108,8 @@ To check:
   - Yugo-Pakistan 1968
 
 
-- East Germany: same thing
-- Cuba: same thing
-- Syria: same thing
-- Finland-Albania 1978?
-- Finland-China 1980
+- East Germany: done
+- Cuba: done
+- Syria: done
+- Finland-Albania 1978? First between the countries, so gets a "yes"
+- Finland-China 1980? Is year-limited, but is first between the countries, so gets a "yes"
