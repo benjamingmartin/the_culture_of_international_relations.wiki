@@ -14,7 +14,7 @@ __PLUS__
 __MINUS__
 - Agreements limited to specific dates (which were usually programs for exchanges, rather than general agreements), except where these were the first or only cultural agreement between the two states in question.
 
-The reason to remove these time-specific agreements is that they are included in the WTI in a highly inconsistent manner, creating misleading results. For example, I removed the “yes” from 419561, “DDR-USSR Cultural Cooperation 1960.” This is just a _Notiz_ noting the “Protokoll zwischen der DDR und die USSR über die kulturelle Zusammenarbeit im Jahre 1960.” This was surely just the annual plan of activities based on the existing and still valid cultural accord of 1956 (which was filed with UNTS). Including this in our “yes” group would make sense, but it is inconsistent; I see from printed East German records that there was a similar agreement “für das Jahr 1959” signed on 26.2.1959, and that’s not in WTI at all. Similarly, a few countries, notably China (PRC), North Korea, and Yugoslavia, filed all of its single-year program amendments in their own national treaty publications, and these have been entered into WTI. Other countries had such year to year agreements, too, but they are not filed here. So counting the ones from these three states would distort the data set. Keeping the first or only ones of this kind between two states make sense, however: the logic of that choice is that this treaty establishes that there was contact, which is important for our network visualizations. 
+The reason to remove these time-specific agreements is that they are included in the WTI in a highly inconsistent manner, creating misleading results. For example, I removed the “yes” from 419561, “DDR-USSR Cultural Cooperation 1960.” This is just a _Notiz_ noting the “Protokoll zwischen der DDR und die USSR über die kulturelle Zusammenarbeit im Jahre 1960.” This was surely just the annual plan of activities based on the existing and still valid cultural accord of 1956 (which was filed with UNTS). Including this in our “yes” group would make sense, but it is inconsistent; I see from printed East German records that there was a similar agreement “für das Jahr 1959” signed on 26.2.1959, and that’s not in WTI at all. Similarly, a few countries, notably China (PRC), North Korea, and Yugoslavia, filed all of its single-year program amendments in their own national treaty publications, and these have been entered into WTI (in Yugoslavia's case, with Yugoslavia as party 1). Other countries had such year-to-year agreements, too, but they are not filed here. So counting the ones from these three states would distort the data set. Keeping the first or only ones of this kind between two states make sense, however: the logic of that choice is that this treaty establishes that there was contact, which is important for our network visualizations. 
 
 May 15, 2020:
 
@@ -97,3 +97,19 @@ So, I am removing "yes" from all all entries for Syria marked in the headnote as
 Same thing with the 19 October 1957 agreement with Czechoslovakia (which was signed with Egypt, not Syria!, see [here](https://www.mzv.cz/cairo/en/bilateral_relations/main_agreements_signed_between_the_czech/index.html)); this is in eWTI as Czecho (party 1) and Egypt (party 2). Have done the same with the agreement with Poland (02-02-1957), and the one with Romania (15-04-1957), and the one with Iran (09-09-1958), and the one with India (25-09-1958),  
 
 Done. So there is just one left with Party 1 Syria which are marked "CULTURE (EGYPT)" but that does not have a corresponding agreement signed by Egypt. This is Syria-Indonesia, 10 October 1955 (556016). I'm basically sure this was signed by Egypt; if/when I can document that I will change the eWTI entry. For now it stays as is. 
+
+...
+October 8, 2020
+Extending 7CULT+ and 7CULTGEN to 1975 or 1980. Principles of exclusion/inclusion are as above.
+To check: 
+- Yugoslavia's agreements. Many are dated (these are especially the ones from Yugoslavia's own treaty list, which were entered into WTI with Yugo as party 1). I keep the "yes" on only those where it's the first/only one with a particular country. These include: 
+  - Yugo-Congo 1967
+  - Yugo-Tunisia 1968
+  - Yugo-Pakistan 1968
+
+
+- East Germany: same thing
+- Cuba: same thing
+- Syria: same thing
+- Finland-Albania 1978?
+- Finland-China 1980
