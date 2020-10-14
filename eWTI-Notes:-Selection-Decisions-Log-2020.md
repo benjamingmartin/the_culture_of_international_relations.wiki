@@ -100,7 +100,7 @@ Done. So there is just one left with Party 1 Syria which are marked "CULTURE (EG
 
 ...
 October 8, 2020
-Extending 7CULT+ and 7CULTGEN to 1975 or 1980. Principles of exclusion/inclusion are as above.
+Extending 7CULT+ and 7CULTGEN to 1980. Principles of exclusion/inclusion are as above.
 To check: 
 - Yugoslavia's agreements. Many are dated (these are especially the ones from Yugoslavia's own treaty list, which were entered into WTI with Yugo as party 1). I keep the "yes" on only those where it's the first/only one with a particular country. These include: 
   - Yugo-Congo 1967
@@ -113,3 +113,17 @@ To check:
 - Syria: done
 - Finland-Albania 1978? First between the countries, so gets a "yes"
 - Finland-China 1980? Is year-limited, but is first between the countries, so gets a "yes"
+
+October 14, 2020
+Checking Spain's agreements, I find that there are a lot of doubles; that is, agreements entered in from UNTS and from Spain's own national treaty publication. Am removing "yes" from the national registry version of two agreements, and keeping the UNTS one, as I have done in other cases. Poland had one such duplicate, too. France had 10! All fixed now (and marked in eWTI column Y).
+
+Rechecked several other countries' agreements, looking for duplicates, just to be sure. 
+China: no duplicates. 
+USA: one duplicate.
+Italy: a duplicate: Egypt-Italy 1959 [556055] is same as Italy-Egypt 8 Feb 1959 [436315]. Removed yes from 556055.  
+East Germany:
+Yugoslavia: 
+Brazil:
+West Germany:
+Argentina:
+Mexico:
