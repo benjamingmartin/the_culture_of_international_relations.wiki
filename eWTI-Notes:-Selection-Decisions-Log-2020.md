@@ -121,9 +121,123 @@ Rechecked several other countries' agreements, looking for duplicates, just to b
 China: no duplicates. 
 USA: one duplicate.
 Italy: a duplicate: Egypt-Italy 1959 [556055] is same as Italy-Egypt 8 Feb 1959 [436315]. Removed yes from 556055.  
-East Germany:
-Yugoslavia: 
-Brazil:
-West Germany:
-Argentina:
-Mexico:
+East Germany: ok
+Yugoslavia: ok
+Brazil: one duplicate (see below, re: Peru).
+Peru: Unclear what the WTI source PEIF (evidently a national source for Peru's agreements) really is. Anyway, this (like other national treaty publications) adds some duplicates. For example, am removing "yes" from 725053, since the same agreement, with Brazil, 14 July 1973 (but with Brazil as party 1) is a UNXX doc: 122319. Checked other Peruvian agreements from this source, no more duplicates.
+
+West Germany: 
+- Germany-Turkey 08-05-1957 is here from UNTS and from WGBA; removed yes from WGBA (424770). 
+- Germany-Mexico 01-02-1977 is here from UNTS and from WGBB; removed yes from WGBB (495654).
+
+Argentina: OK. Unclear what the WTI source ARIF (evidently a national source for Argentina's agreements) really is. 
+ 
+Mexico: several duplicates, in which a Mexican-national source (MXLR) duplicated an agreement from UNTS. Removed yes from all national-source versions, kept the UNTS (UNXX) versions. Also one case where a British source (UKTS) duplicated a treaty from UNTS. Done.
+
+
+OK, so one way to really check this would be to go through each national source alongside UNTS, and look systematically for duplicates. Do this with WTI's own 7CULT selected, and then again in my own 7CULT+. 
+Sources I have checked:
+ARIF
+ATL: found duplicates
+ATS: found duplicates
+BELA
+BEMB
+BOIF
+BRAI
+BRIF
+BUSM
+CCJC
+CHIT
+CMPS
+COTC
+CTRC
+CTS
+CUGO
+CUPL
+CYOG
+DKT
+ECRO: one duplicate (Ecuador-Israel)
+EGDA
+EGDZ
+EGND
+EGVV: one duplicate (East Germany-Belgium)
+ESTC
+FIAS
+FRJO: several duplicates
+FRPR 
+FRRT: one duplicate
+FRTA: two duplicates
+GADA
+GRIF
+GRJO
+GULA
+HOLA
+HUHJ: one duplicate (Hungary-Mexico 1975)
+ICST: one duplicate (Denmark-Iceland 1965)
+INMR
+INTM
+IRTB: one duplicate
+ITDI
+ITGU: one duplicate (Italy-Finland 1976)
+IVJO
+JHZ
+JJS
+KNGK
+KSIF
+KSTL
+KSTS
+LERT
+LETC
+LRAI
+LTS
+MATS
+MOB
+
+[From here I started searching each source against all sources, not just against UNTS+UNXX.]
+
+MXDO: eight duplicates!
+MXLR
+NDLDC
+NEMR
+NET: one duplicate
+NITF
+NORT
+PEIF
+PHIF
+PHTS
+PKTS
+PODZ: one duplicate
+POSH
+POYB
+POZU
+PTDG
+RGBL
+SITL
+SLIF
+SMIF
+SPBO: several duplicates
+SPTI
+SUGG
+SUSG
+SUST
+SVOF
+SVRG
+SYDL
+SYIF
+SYJO
+SYRP
+TORT
+TURG
+TUYB
+UKCP: one duplicate
+UKTS: two duplicates
+URTC
+USIA
+VKNG
+VZTP
+WGBA: one duplicate
+WGBB: one duplicate
+YUJP: two duplicates
+
+Phew! 
+Total number of 7CULT+ agreements 1935-1980 is now: 1754.
