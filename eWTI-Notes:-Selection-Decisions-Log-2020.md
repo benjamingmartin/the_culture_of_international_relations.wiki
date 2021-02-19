@@ -252,4 +252,4 @@ The editing continues, alas. I have located a duplicate and several agreements t
   
 While I'm at it I search for "amendment" in the titles and found another agreement (Italy-France) that was just amending an earlier GCA. Removed CultGen=yes from that, too.
 
-Total number of 7CultGen agreements 1935-1980 is now: 1375.
+Total number of 7CultGen agreements 1935-1980 is now: 1375. (Total, 1935-1999=1760)
