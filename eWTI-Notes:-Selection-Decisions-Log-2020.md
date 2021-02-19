@@ -241,3 +241,15 @@ YUJP: two duplicates
 
 Phew! 
 Total number of 7CULT+ agreements 1935-1980 is now: 1754.
+...
+
+19 February 2021:
+The editing continues, alas. I have located a duplicate and several agreements that, from their titles, should not be in the CultGen collection. Have removed "CultGen=yes" from these, including (for example):
+- Bulgaria-Poland 1966, "Cultural Information Centers"
+- Norway-Italy 1966, "Cultural institutes tax free"
+- East Germany-Hungary 1966, "German Culture and Information Center in Budapest"
+- France-West Germany, 1966, "Modification of 1965 Cultural Agreement"
+  
+While I'm at it I search for "amendment" in the titles and found another agreement (Italy-France) that was just amending an earlier GCA. Removed CultGen=yes from that, too.
+
+Total number of 7CultGen agreements 1935-1980 is now: 1375.
