@@ -253,3 +253,10 @@ The editing continues, alas. I have located a duplicate and several agreements t
 While I'm at it I search for "amendment" in the titles and found another agreement (Italy-France) that was just amending an earlier GCA. Removed CultGen=yes from that, too.
 
 Total number of 7CultGen agreements 1935-1980 is now: 1375. (Total, 1935-1999=1760)
+
+...
+8 March 2021:
+France-Romania 25 June 1969, 110533, is an agreement creating a French Library in Bucharest and a Romanian one in Paris: not a GCA. Am removing "CultGen=yes" from this one.
+
+Total number of 7CultGen agreements 1935-1980 is now: 1374. (Total, 1935-1999=1759)
+ 
