@@ -260,3 +260,7 @@ France-Romania 25 June 1969, 110533, is an agreement creating a French Library i
 
 Total number of 7CultGen agreements 1935-1980 is now: 1374. (Total, 1935-1999=1759)
  
+10 March:
+Australia-Philippines 1977 was a duplicate of Philippines-Australia 1977 (and this one is a UNTS one, with text). Removed CultGen=yes from the Austra-Phil version. And so:
+
+Total number of 7CultGen agreements 1935-1980 is now: 1373. (Total, 1935-1999=1758)
