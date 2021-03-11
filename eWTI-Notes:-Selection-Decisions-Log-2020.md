@@ -264,3 +264,9 @@ Total number of 7CultGen agreements 1935-1980 is now: 1374. (Total, 1935-1999=17
 Australia-Philippines 1977 was a duplicate of Philippines-Australia 1977 (and this one is a UNTS one, with text). Removed CultGen=yes from the Austra-Phil version. And so:
 
 Total number of 7CultGen agreements 1935-1980 is now: 1373. (Total, 1935-1999=1758)
+
+11 March:
+1) Spain-USA 1964 ("FINANCING CULTURAL EXCHANGE PROGRAMS") is just an amendment to an earlier agreement, 1958, which was itself about financing of "educational" programs, and so has the WTI tag "4EDUC" (not even 7EDUC). Removing CultGen=yes from this.
+2) The cultural agreements between the UK and USSR were two-year programs. I have added dates to their titles (dates which do in fact appear in the UNTS titles, but were not entered into WTI), and removed six of these from CultGen. I am keeping the first one to be filed with UNTS (UK-USSR 1 December 1959, 105032). In fact, this one also refers back to two earlier agreements (Soviet communniqués) which are also in WTI, but for which we do not have the texts. So it is also a 2-year agreement of the kind I usually eliminate. But I will keep this one, as it is the first for which I have text; and because the text is very detailed and interesting!
+ 
+Total number of 7CultGen agreements 1935-1980 is now: 1366. (Total, 1935-1999=1751)
