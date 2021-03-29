@@ -271,7 +271,10 @@ Total number of 7CultGen agreements 1935-1980 is now: 1373. (Total, 1935-1999=17
  
 Total number of 7CultGen agreements 1935-1980 is now: 1366. (Total, 1935-1999=1751)
 
-29 March:
-- Found a duplicate: Colombia-Spain 1 April 1953 is duplicate of Spain-Colombia 11 April 1954 (121203, a UNTS doc). The first one was incorrectly dated; have removed yes from it in 7CULT+ and 7CULTGEN.
+__29 March 2021__
+Found duplicates: 
+- Colombia-Spain 1 April 1953 is duplicate of Spain-Colombia 11 April 1954 (121203, a UNTS doc). (The first one was incorrectly dated) 
+- Guatemala-Spain 27 April 1964 is duplicate of Spain-Guatemala, same date but UNTS (132090). 
+Have removed "yes" from these in 7CULT+ and 7CULTGEN.
 
-Total number of 7CultGen agreements 1935-1980 is now: 1365. (Total, 1935-1999=1750)
+Total number of 7CultGen agreements 1935-1980 is now: 1364. (Total, 1935-1999=1749)
