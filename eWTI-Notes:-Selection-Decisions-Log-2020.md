@@ -276,5 +276,7 @@ Found duplicates:
 - Colombia-Spain 1 April 1953 is duplicate of Spain-Colombia 11 April 1954 (121203, a UNTS doc). (The first one was incorrectly dated) 
 - Guatemala-Spain 27 April 1964 is duplicate of Spain-Guatemala, same date but UNTS (132090). 
 Have removed "yes" from these in 7CULT+ and 7CULTGEN.
+- Treaty 513024, Portugal-Brazil 1971, is actually “supplement to cult agreement of 1966”. Am removing yes from CultGen, but leaving in for 7Cult+.
 
-Total number of 7CultGen agreements 1935-1980 is now: 1364. (Total, 1935-1999=1749)
+
+Total number of 7CultGen agreements 1935-1980 is now: 1363. (Total, 1935-1999=1748)
