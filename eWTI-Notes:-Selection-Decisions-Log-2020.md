@@ -270,3 +270,8 @@ Total number of 7CultGen agreements 1935-1980 is now: 1373. (Total, 1935-1999=17
 2) The cultural agreements between the UK and USSR were two-year programs. I have added dates to their titles (dates which do in fact appear in the UNTS titles, but were not entered into WTI), and removed six of these from CultGen. I am keeping the first one to be filed with UNTS (UK-USSR 1 December 1959, 105032). In fact, this one also refers back to two earlier agreements (Soviet communniqués) which are also in WTI, but for which we do not have the texts. So it is also a 2-year agreement of the kind I usually eliminate. But I will keep this one, as it is the first for which I have text; and because the text is very detailed and interesting!
  
 Total number of 7CultGen agreements 1935-1980 is now: 1366. (Total, 1935-1999=1751)
+
+29 March:
+- Found a duplicate: Colombia-Spain 1 April 1953 is duplicate of Spain-Colombia 11 April 1954 (121203, a UNTS doc). The first one was incorrectly dated; have removed yes from it in 7CULT+ and 7CULTGEN.
+
+Total number of 7CultGen agreements 1935-1980 is now: 1365. (Total, 1935-1999=1750)
